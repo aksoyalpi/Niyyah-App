@@ -1,4 +1,4 @@
-package com.example.niyyah_app.blocker
+package com.axoi.niyyah.blocker
 
 import android.accessibilityservice.AccessibilityService
 import android.content.ComponentName
@@ -6,9 +6,9 @@ import android.content.Intent
 import android.os.Handler
 import android.os.Looper
 import android.view.accessibility.AccessibilityEvent
-import com.example.niyyah_app.content.ContentLibrary
-import com.example.niyyah_app.store.SettingsStore
-import com.example.niyyah_app.store.StatsStore
+import com.axoi.niyyah.content.ContentLibrary
+import com.axoi.niyyah.store.SettingsStore
+import com.axoi.niyyah.store.StatsStore
 
 class BlockerService : AccessibilityService() {
 
@@ -89,8 +89,8 @@ class BlockerService : AccessibilityService() {
     companion object {
         val componentName: ComponentName
             get() = ComponentName(
-                "com.example.niyyah_app",
-                "com.example.niyyah_app.blocker.BlockerService",
+                "com.axoi.niyyah",
+                "com.axoi.niyyah.blocker.BlockerService",
             )
     }
 }

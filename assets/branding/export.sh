@@ -59,5 +59,6 @@ render icon.svg 1024        "$OUT/niyyah_icon_1024.png"
 magick "$OUT/niyyah_icon_1024.png" -background white -alpha remove -alpha off "$OUT/niyyah_icon_1024.png"
 render icon_rounded.svg 512 "$OUT/niyyah_playstore_512.png"
 rsvg-convert og.svg -o "$OUT/og_image.png"
+rsvg-convert feature_graphic.svg -o "$OUT/feature_graphic_1024x500.png"
 
 echo "Done."

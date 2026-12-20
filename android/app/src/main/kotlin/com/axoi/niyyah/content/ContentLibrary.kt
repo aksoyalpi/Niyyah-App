@@ -1,4 +1,4 @@
-package com.example.niyyah_app.content
+package com.axoi.niyyah.content
 
 import android.content.Context
 import org.json.JSONArray

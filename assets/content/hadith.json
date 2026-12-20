@@ -9,7 +9,7 @@
     "id": "hadith-nawawi-002",
     "arabic": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
     "translationEn": "Islam is built upon five: the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving zakat, the pilgrimage, and fasting Ramadan.",
-    "source": "40 Hadith Nawawi 2"
+    "source": "40 Hadith Nawawi 3"
   },
   {
     "id": "hadith-nawawi-005",
@@ -19,7 +19,7 @@
   },
   {
     "id": "hadith-nawawi-006",
-    "arabic": "الْحَلَالُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ",
+    "arabic": "إِنَّ الْحَلَالَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ",
     "translationEn": "The lawful is clear and the unlawful is clear, and between them are matters that are doubtful.",
     "source": "40 Hadith Nawawi 6"
   },
@@ -31,7 +31,7 @@
   },
   {
     "id": "hadith-nawawi-011",
-    "arabic": "ذَرْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ",
+    "arabic": "دَعْ مَا يُرِيبُكَ إِلَى مَا لَا يُرِيبُكَ",
     "translationEn": "Leave what makes you doubt for what does not make you doubt.",
     "source": "40 Hadith Nawawi 11"
   },
@@ -51,25 +51,25 @@
     "id": "hadith-nawawi-014",
     "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
     "translationEn": "Whoever believes in Allah and the Last Day, let him speak good or remain silent.",
-    "source": "40 Hadith Nawawi 14"
+    "source": "40 Hadith Nawawi 15"
   },
   {
     "id": "hadith-nawawi-015",
     "arabic": "لَا تَغْضَبْ",
     "translationEn": "Do not become angry.",
-    "source": "40 Hadith Nawawi 15"
+    "source": "40 Hadith Nawawi 16"
   },
   {
     "id": "hadith-nawawi-016",
     "arabic": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
     "translationEn": "Be mindful of Allah wherever you are; follow a bad deed with a good deed and it will erase it; and treat people with good character.",
-    "source": "40 Hadith Nawawi 16"
+    "source": "40 Hadith Nawawi 18"
   },
   {
     "id": "hadith-nawawi-017",
     "arabic": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
     "translationEn": "Indeed Allah is Beautiful and loves beauty.",
-    "source": "40 Hadith Nawawi 17"
+    "source": "Sahih Muslim 91"
   },
   {
     "id": "hadith-riyad-strong",
@@ -139,8 +139,8 @@
   },
   {
     "id": "hadith-riyad-replace",
-    "arabic": "مَنْ تَرَكَ شَيْئًا لِلَّهِ، عَوَّضَهُ اللَّهُ خَيْرًا مِنْهُ",
-    "translationEn": "Whoever gives up something for the sake of Allah, Allah will replace it with something better.",
+    "arabic": "إِنَّكَ لَنْ تَدَعَ شَيْئًا لِلَّهِ إِلَّا بَدَّلَكَ اللَّهُ بِهِ مَا هُوَ خَيْرٌ لَكَ مِنْهُ",
+    "translationEn": "You will never leave anything for the sake of Allah except that Allah will replace it with something better for you.",
     "source": "Musnad Ahmad"
   },
   {
@@ -164,7 +164,7 @@
   {
     "id": "hadith-riyad-modesty",
     "arabic": "الْإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
-    "translationEn": "Faith has over sixty branches, and modesty is a branch of faith.",
+    "translationEn": "Faith has seventy-odd branches, and modesty is a branch of faith.",
     "source": "Bukhari & Muslim"
   },
   {
@@ -211,9 +211,9 @@
   },
   {
     "id": "hadith-riyad-mother",
-    "arabic": "قِرَّ مَعَهَا، فَإِنَّ الْجَنَّةَ تَحْتَ أَقْدَامِهَا",
-    "translationEn": "Stay close to her, for Paradise lies beneath her feet.",
-    "source": "Musnad Ahmad"
+    "arabic": "الْزَمْهَا، فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا",
+    "translationEn": "Stay with her, for Paradise lies beneath her feet.",
+    "source": "Sunan an-Nasa'i 3104"
   },
   {
     "id": "hadith-riyad-death",
@@ -225,7 +225,7 @@
     "id": "hadith-riyad-five",
     "arabic": "اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ",
     "translationEn": "Take advantage of five things before five others: your youth before your old age, your health before your sickness, your wealth before your poverty, your free time before your busyness, and your life before your death.",
-    "source": "Sahih al-Hakim"
+    "source": "al-Mustadrak (al-Hakim)"
   },
   {
     "id": "hadith-riyad-kindness",
@@ -271,7 +271,7 @@
   },
   {
     "id": "hadith-riyad-intention-record",
-    "arabic": "مَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا، كَتَبَهَا اللَّهُ عِنْدَهُ كَامِلَةً",
+    "arabic": "مَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا، كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
     "translationEn": "Whoever intends a good deed and does not do it, Allah records it with Him as a complete good deed.",
     "source": "Bukhari & Muslim"
   },
@@ -279,7 +279,7 @@
     "id": "hadith-riyad-ihsan",
     "arabic": "إِنَّ اللَّهَ يُحِبُّ إِذَا عَمِلَ أَحَدُكُمْ عَمَلًا أَنْ يُتْقِنَهُ",
     "translationEn": "Indeed, Allah loves that when one of you does a task, he does it with excellence.",
-    "source": "Sunan al-Bayhaqi"
+    "source": "Shu'ab al-Iman (al-Bayhaqi)"
   },
   {
     "id": "hadith-riyad-salam",
@@ -289,7 +289,7 @@
   },
   {
     "id": "hadith-riyad-dhikr",
-    "arabic": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُهُ، مَثَلُ الْحَيِّ وَالْمَيِّتِ",
+    "arabic": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ رَبَّهُ، مَثَلُ الْحَيِّ وَالْمَيِّتِ",
     "translationEn": "The example of the one who remembers his Lord and the one who does not remember Him is like the living and the dead.",
     "source": "Sahih al-Bukhari"
   },
@@ -297,11 +297,11 @@
     "id": "hadith-riyad-plant",
     "arabic": "إِنْ قَامَتِ السَّاعَةُ وَفِي يَدِ أَحَدِكُمْ فَسِيلَةٌ، فَإِنِ اسْتَطَاعَ أَنْ لَا تَقُومَ حَتَّى يَغْرِسَهَا، فَلْيَغْرِسْهَا",
     "translationEn": "If the Hour comes while one of you is holding a palm shoot, let him plant it if he can before it comes.",
-    "source": "Musnad Ahmad"
+    "source": "al-Adab al-Mufrad (al-Bukhari)"
   },
   {
     "id": "hadith-riyad-oppressed",
-    "arabic": "اتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهُ لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ",
+    "arabic": "اتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهَا لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ",
     "translationEn": "Beware of the supplication of the oppressed, for there is no barrier between it and Allah.",
     "source": "Sahih al-Bukhari"
   }

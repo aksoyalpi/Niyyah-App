@@ -260,6 +260,20 @@ is on content, not design.
   r=64 at (512, 265) float above bowl; glyph spans 63% of canvas vertically,
   reads at 16px. macOS/Windows template icons left (desktop not a target).
   Verified: `flutter build apk --debug` (resource link OK), analyze + test.
+- M10 in progress (Dec 20, 2026): **Android Play Store prep** (iOS skipped
+  for now). Application ID + Kotlin package renamed `com.example.niyyah_app`
+  → `com.axoi.niyyah` (matches iOS/website). Release signing configured in
+  `android/app/build.gradle.kts`; keystore at `~/.android-keystores/
+  niyyah-upload.jks`, credentials in gitignored `android/key.properties`.
+  `flutter build appbundle --release` → signed `app-release.aab` (~51 MB);
+  release APK installed + overlay verified on device. In-app Accessibility
+  disclosure dialog added before opening system settings (Play policy).
+  Store assets in `store/play/` (listing.md with copy + Play declarations,
+  512 icon, 1024x500 feature graphic, 4× 1080x1920 9:16 screenshots).
+  Website: `website/privacy-app.html` (app privacy policy, linked from
+  index/privacy/imprint footers; brand icons on legal pages updated to Noon;
+  needs deploy to niyyah.pages.dev). Keystore backup + Play Console account
+  + first AAB upload pending user. No INTERNET permission in release build.
 
 
 ## Verification

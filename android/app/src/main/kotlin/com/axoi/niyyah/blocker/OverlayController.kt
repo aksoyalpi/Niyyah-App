@@ -1,4 +1,4 @@
-package com.example.niyyah_app.blocker
+package com.axoi.niyyah.blocker
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -10,8 +10,8 @@ import android.view.WindowManager
 import android.widget.Button
 import android.widget.ScrollView
 import android.widget.TextView
-import com.example.niyyah_app.R
-import com.example.niyyah_app.content.ContentLibrary
+import com.axoi.niyyah.R
+import com.axoi.niyyah.content.ContentLibrary
 
 class OverlayController(
     private val context: Context,

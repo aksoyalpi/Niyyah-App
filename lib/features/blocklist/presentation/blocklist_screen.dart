@@ -31,7 +31,8 @@ class _BlocklistScreenState extends ConsumerState<BlocklistScreen> {
       body: Column(
         children: [
           permissions.maybeWhen(
-            data: (p) => p.isComplete ? const SizedBox.shrink() : _PermissionBanner(p),
+            data: (p) =>
+                p.isComplete ? const SizedBox.shrink() : _PermissionBanner(p),
             orElse: () => const SizedBox.shrink(),
           ),
           Padding(
@@ -45,7 +46,8 @@ class _BlocklistScreenState extends ConsumerState<BlocklistScreen> {
                 ),
                 isDense: true,
               ),
-              onChanged: (value) => setState(() => _query = value.trim().toLowerCase()),
+              onChanged: (value) =>
+                  setState(() => _query = value.trim().toLowerCase()),
             ),
           ),
           Expanded(
@@ -134,7 +136,7 @@ final class _PermissionBanner extends ConsumerWidget {
             _PermissionRow(
               done: status.accessibility,
               label: 'Accessibility (detect blocked apps)',
-              onTap: bridge.openAccessibilitySettings,
+              onTap: () => _confirmAccessibility(context, bridge),
             ),
             const SizedBox(height: 8),
             _PermissionRow(
@@ -153,6 +155,36 @@ final class _PermissionBanner extends ConsumerWidget {
       ),
     );
   }
+}
+
+Future<void> _confirmAccessibility(
+  BuildContext context,
+  AndroidBridge bridge,
+) async {
+  final allowed = await showDialog<bool>(
+    context: context,
+    builder: (dialogContext) => AlertDialog(
+      title: const Text('Accessibility access'),
+      content: const Text(
+        'Niyyah uses the Accessibility service to detect when you open an app '
+        'on your block list, so it can show a verse or hadith first.\n\n'
+        'Niyyah does not read the content of your screen, your keystrokes, or '
+        'any personal data. Everything stays on your device.\n\n'
+        'On the next screen, enable "Niyyah App Blocker" to allow this.',
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(dialogContext).pop(false),
+          child: const Text('Not now'),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.of(dialogContext).pop(true),
+          child: const Text('Continue'),
+        ),
+      ],
+    ),
+  );
+  if (allowed == true) await bridge.openAccessibilitySettings();
 }
 
 final class _PermissionRow extends StatelessWidget {
@@ -177,11 +209,7 @@ final class _PermissionRow extends StatelessWidget {
         ),
         const SizedBox(width: 8),
         Expanded(child: Text(label)),
-        if (!done)
-          TextButton(
-            onPressed: onTap,
-            child: const Text('Enable'),
-          ),
+        if (!done) TextButton(onPressed: onTap, child: const Text('Enable')),
       ],
     );
   }
@@ -211,7 +239,10 @@ final class _IosBlocklistView extends ConsumerWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('Apps to block', style: Theme.of(context).textTheme.titleMedium),
+                  Text(
+                    'Apps to block',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
                   const SizedBox(height: 8),
                   Text(
                     '${count.value ?? 0} apps and categories selected',
@@ -221,7 +252,10 @@ final class _IosBlocklistView extends ConsumerWidget {
                   const Text(
                     'When a selected app is opened, Niyyah shows a verse or '
                     'hadith before it can be used.',
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 12),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                    ),
                   ),
                   const SizedBox(height: 12),
                   FilledButton(
@@ -256,20 +290,25 @@ final class _IosAuthCard extends ConsumerWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('Screen Time access', style: Theme.of(context).textTheme.titleMedium),
+            Text(
+              'Screen Time access',
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
             const SizedBox(height: 8),
             Text(
               denied
                   ? 'Access was denied. Re-enable it under iOS Settings > '
-                      'Screen Time, then try again.'
+                        'Screen Time, then try again.'
                   : 'Niyyah needs Screen Time access to show a verse instead '
-                      'of blocked apps.',
+                        'of blocked apps.',
               style: const TextStyle(color: AppColors.textSecondary),
             ),
             const SizedBox(height: 12),
             FilledButton(
               onPressed: () async {
-                final result = await ref.read(iosBridgeProvider).requestAuthorization();
+                final result = await ref
+                    .read(iosBridgeProvider)
+                    .requestAuthorization();
                 if (result == IosAuthorizationStatus.approved) {
                   ref.invalidate(iosAuthorizationProvider);
                   ref.invalidate(iosSelectionCountProvider);

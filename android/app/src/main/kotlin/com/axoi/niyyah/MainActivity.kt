@@ -1,6 +1,6 @@
-package com.example.niyyah_app
+package com.axoi.niyyah
 
-import com.example.niyyah_app.bridge.BridgeChannel
+import com.axoi.niyyah.bridge.BridgeChannel
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel

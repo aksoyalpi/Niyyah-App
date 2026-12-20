@@ -1,4 +1,4 @@
-package com.example.niyyah_app.store
+package com.axoi.niyyah.store
 
 import android.content.Context
 import android.content.SharedPreferences

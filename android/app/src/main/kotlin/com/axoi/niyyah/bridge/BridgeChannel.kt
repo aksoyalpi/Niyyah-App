@@ -1,4 +1,4 @@
-package com.example.niyyah_app.bridge
+package com.axoi.niyyah.bridge
 
 import android.content.ComponentName
 import android.content.Context
@@ -9,8 +9,8 @@ import android.net.Uri
 import android.os.PowerManager
 import android.provider.Settings
 import android.view.View
-import com.example.niyyah_app.blocker.BlockerService
-import com.example.niyyah_app.store.StatsStore
+import com.axoi.niyyah.blocker.BlockerService
+import com.axoi.niyyah.store.StatsStore
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import java.io.ByteArrayOutputStream

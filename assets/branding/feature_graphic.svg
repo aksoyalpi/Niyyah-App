@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <rect width="1024" height="500" fill="#FAF6EF"/>
+  <circle cx="960" cy="60" r="150" fill="#2F6B4F" fill-opacity="0.06"/>
+  <circle cx="80" cy="460" r="110" fill="#2F6B4F" fill-opacity="0.05"/>
+
+  <svg x="84" y="130" width="240" height="240" viewBox="0 0 1024 1024">
+    <rect width="1024" height="1024" rx="225.28" fill="#FAF6EF" stroke="#2F6B4F" stroke-opacity="0.25" stroke-width="10"/>
+    <g fill="none" stroke="#2F6B4F" stroke-width="80" stroke-linecap="round">
+      <path d="M 244.2 422.5 A 285 285 0 1 0 779.8 422.5"/>
+    </g>
+    <circle cx="512" cy="265" r="64" fill="#2F6B4F"/>
+  </svg>
+
+  <text x="380" y="255" font-family="Amiri" font-size="150" fill="#2F6B4F">Niyyah</text>
+  <text x="384" y="318" font-family="sans-serif" font-size="33" fill="#6F6A63">Read a verse instead of scrolling.</text>
+  <text x="384" y="368" font-family="sans-serif" font-size="22" fill="#2F6B4F" letter-spacing="2">OFFLINE · NO ACCOUNT · FREE</text>
+</svg>
