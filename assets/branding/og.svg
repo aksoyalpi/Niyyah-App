@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAF6EF"/>
+  <svg x="175" y="155" width="320" height="320" viewBox="0 0 1024 1024">
+    <rect width="1024" height="1024" rx="225.28" fill="#FAF6EF" stroke="#2F6B4F" stroke-opacity="0.25" stroke-width="10"/>
+    <g fill="none" stroke="#2F6B4F" stroke-width="80" stroke-linecap="round">
+      <path d="M 244.2 422.5 A 285 285 0 1 0 779.8 422.5"/>
+    </g>
+    <circle cx="512" cy="265" r="64" fill="#2F6B4F"/>
+  </svg>
+  <text x="565" y="368" font-family="Amiri" font-size="160" fill="#2F6B4F">Niyyah</text>
+</svg>

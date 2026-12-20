@@ -233,9 +233,34 @@ is on content, not design.
      ShieldActionExtension needed explicit `import Foundation` (Date/
      Calendar/TimeInterval not in scope via DeviceActivity alone).
   5. ShieldConfigExtension compiled clean on first compile attempt.
-  Repo is public; gh CLI authenticated (ssh protocol). Unsigned build =
-  `flutter build ios --release --no-codesign` succeeds; device install still
-  needs enrollment + App IDs (Family Controls dev + App Group) + signing.
+   Repo is public; gh CLI authenticated (ssh protocol). Unsigned build =
+   `flutter build ios --release --no-codesign` succeeds; device install still
+   needs enrollment + App IDs (Family Controls dev + App Group) + signing.
+- M9 done (Sep 6, 2026): **Branding/Rework-Icon**. Old green-crescent icon
+  replaced by נ (Noon letter, bowl + dot = intention) — beige `#FAF6EF`
+  background + green `#2F6B4F` motif (brand inversion; matches in-app
+  white/beige + green). Source of truth: `assets/branding/` masters
+  (`icon.svg` full-bleed square, `icon_rounded.svg` 22% radius,
+  `icon_maskable.svg` 72% scale, `icon_foreground.svg` 86% scale, `og.svg`).
+  `export.sh` (rsvg-convert + ImageMagick + inline python reading iOS
+  Contents.json) regenerates EVERYTHING deterministically: Android legacy
+  mipmaps (rounded/alpha) + adaptive foregrounds (no adaptive icons existed
+  before — added `mipmap-anydpi-v26/ic_launcher[_round].xml`,
+  `values/colors.xml` ic_launcher_background, manifest `roundIcon`), all 19
+  iOS AppIconSet PNGs (replaced Flutter template icons; iOS master flattened
+  to srgb, no alpha — verified), web favicon+icons (+maskable),
+  `website/assets/icon.svg` + the two inline brand SVGs in `website/index.html`
+  (nav `bm-nav`/footer masks removed, now stroke path), and marketing exports
+  in `assets/branding/export/` (niyyah_icon_1024.png flattened,
+  niyyah_playstore_512.png rounded/alpha, og_image.png 1200x630 with "Niyyah"
+  wordmark — Amiri via fontconfig: registered ~/.fonts from res/font; NOT
+  reproducible on CI/macos without that step). Noon geometry: circle c=(512,
+  523) r=285 arc 220° through bottom (ends at azimuth 200°/340° = lifted 20°
+  above horizontal, converge inward — de-smiley), stroke 80 round caps; dot
+  r=64 at (512, 265) float above bowl; glyph spans 63% of canvas vertically,
+  reads at 16px. macOS/Windows template icons left (desktop not a target).
+  Verified: `flutter build apk --debug` (resource link OK), analyze + test.
+
 
 ## Verification
 
