@@ -55,7 +55,7 @@ Read our privacy policy: https://niyyah.pages.dev/privacy-app.html
 ```
 
 **App category:** Productivity (alternative: Lifestyle)
-**Tags:** Digital wellbeing, Focus, Habit
+**Tags (max 5, from Google Play's fixed list):** Religious text, Self-help, Productivity, Lifestyle, Privacy & security
 **Contact email:** kontakt@alperenaksoy.de
 **Website:** https://niyyah.pages.dev
 **Privacy policy URL:** https://niyyah.pages.dev/privacy-app.html (requires deploying the updated website)
@@ -66,13 +66,13 @@ Read our privacy policy: https://niyyah.pages.dev/privacy-app.html
 | --- | --- | --- |
 | App icon | `store/play/graphics/icon_512.png` | 512×512 PNG |
 | Feature graphic | `store/play/graphics/feature_graphic_1024x500.png` | 1024×500 PNG |
-| Phone screenshots | `store/play/screenshots_9x16/01..04_*.png` | 4 × 1080×1920 PNG, 9:16 |
+| Phone screenshots | `store/play/screenshots_9x16/01..04_*.png` | 4 × 1080×1920 PNG, 9:16, minimalist branded frames (generator: `store/play/screenshot_kit/render.py`) |
 | Raw phone captures | `store/play/screenshots/*.png` | 1084×2412 source captures (keep for reference) |
 
 Screenshot order for the listing:
 1. `01_dashboard.png` — dashboard + verse preview
 2. `02_overlay.png` — the blocking overlay with hadith
-3. `03_block_apps.png` — app block list with Instagram blocked
+3. `03_block_apps.png` — app block list with social apps blocked (Facebook, Instagram, LinkedIn, Pinterest, Snapchat, Telegram, TikTok, WhatsApp Business, YouTube)
 4. `04_settings.png` — content and session settings
 
 ## Play Console declarations

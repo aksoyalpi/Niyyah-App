@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: "Fraunces";
+    src: url("../../../website/assets/fonts/Fraunces-600-latin.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Fraunces";
+    src: url("../../../website/assets/fonts/Fraunces-Italic-600-latin.woff2") format("woff2");
+    font-weight: 600;
+    font-style: italic;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #FAF6EF;
+    color: #211F1C;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "DejaVu Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .slide {
+    position: relative; width: 1080px; height: 1920px; overflow: hidden;
+    background:
+      radial-gradient(circle at 92% 6%, rgba(47,107,79,0.09) 0, rgba(47,107,79,0.09) 190px, rgba(47,107,79,0) 191px),
+      radial-gradient(circle at 4% 96%, rgba(47,107,79,0.07) 0, rgba(47,107,79,0.07) 230px, rgba(47,107,79,0) 231px),
+      #FCFBF7;
+  }
+  .grain {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(47,107,79,0.055) 1px, transparent 1px);
+    background-size: 34px 34px;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent 34%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent 34%);
+  }
+  header {
+    position: absolute; top: 62px; left: 78px; right: 78px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand svg { width: 40px; height: 40px; }
+  .brand span {
+    font-family: "Fraunces", Georgia, serif; font-weight: 600;
+    font-size: 32px; letter-spacing: -0.01em; color: #2F6B4F;
+  }
+  .page {
+    font-size: 17px; letter-spacing: 0.22em; color: #9A948A;
+    font-weight: 600;
+  }
+  .copy {
+    position: absolute; top: 152px; left: 78px; right: 78px;
+  }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 18px; font-weight: 700; letter-spacing: 0.24em;
+    text-transform: uppercase; color: #2F6B4F;
+  }
+  .kicker::before {
+    content: ""; width: 26px; height: 2px; background: #2F6B4F; border-radius: 2px;
+  }
+  h1 {
+    margin-top: 22px;
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-weight: 600; font-size: 80px; line-height: 1.03;
+    letter-spacing: -0.025em; color: #211F1C;
+  }
+  h1 em { font-style: italic; color: #2F6B4F; }
+  .sub {
+    margin-top: 24px; max-width: 760px;
+    font-size: 27px; line-height: 1.4; color: #6F6A63;
+  }
+  .phone-wrap {
+    position: absolute; left: 50%; top: 456px;
+    transform: translateX(-50%);
+    width: 656px; height: 1432px;
+  }
+  .phone-shadow {
+    position: absolute; inset: 30px 10px -6px 10px;
+    background: rgba(33,31,28,0.28);
+    filter: blur(44px);
+    border-radius: 80px;
+  }
+  .phone {
+    position: relative;
+    width: 656px;
+    padding: 11px;
+    background: #1C1A17;
+    border-radius: 70px;
+    box-shadow:
+      0 0 0 1.5px rgba(255,255,255,0.10) inset,
+      0 2px 0 rgba(255,255,255,0.14) inset;
+  }
+  .phone img {
+    display: block; width: 634px; height: auto;
+    border-radius: 59px;
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="grain"></div>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <g fill="none" stroke="#2F6B4F" stroke-width="5" stroke-linecap="round">
+          <path d="M15.3 26.4A17.8 17.8 0 1 0 48.7 26.4"/>
+        </g>
+        <circle cx="32" cy="16.6" r="4" fill="#2F6B4F"/>
+      </svg>
+      <span>Niyyah</span>
+    </div>
+    <div class="page">__PAGE__</div>
+  </header>
+
+  <div class="copy">
+    <div class="kicker">__KICKER__</div>
+    <h1>__TITLE__</h1>
+    <p class="sub">__SUB__</p>
+  </div>
+
+  <div class="phone-wrap">
+    <div class="phone-shadow"></div>
+    <div class="phone"><img src="__IMAGE__" alt=""></div>
+  </div>
+</div>
+</body>
+</html>
