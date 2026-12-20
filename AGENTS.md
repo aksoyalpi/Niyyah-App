@@ -23,10 +23,13 @@ is on content, not design.
   4. Session expires while user stays in app → overlay again (cycle repeats).
   5. User leaves app before expiry → session discarded; next open = full cycle.
   6. No other bypass. Reboot → no active session.
-- **Content**: fully offline, bundled JSON. ~50 short Hadiths (Riyad as-Salihin /
-  40 Hadith Nawawi) + ~50 well-known Quran verses. **Arabic + English
-  translation** (user chose English, not German, despite speaking German).
-  User must review religious texts before release.
+- **Content**: fully offline, bundled JSON. ~50 short Hadiths (40 Hadith
+  Nawawi, Sahih al-Bukhari, Sahih Muslim, Tirmidhi, Abu Dawud, Nasa'i, Ibn
+  Majah) + ~50 well-known Quran verses. **Arabic + English translation** (user
+  chose English, not German, despite speaking German). Sources (verified Dec
+  20, 2026 against the references): Quran Arabic = Tanzil Uthmani, Quran
+  English = Sahih International, Hadith = sunnah.com editions with
+  `<Collection> <Number>` source strings.
 - **Reading-time tracking**: automatic — time from overlay shown until
   confirmation tap (includes the 10s minimum), capped at ~5 min. No in-app
   reading mode in MVP.
@@ -141,7 +144,7 @@ is on content, not design.
 
 - M1 done: AGENTS.md, deps, theme, 3-tab shell (Dashboard / Block Apps /
   Settings).- M2 done: content models + JSON library (50 Quran, 51 Hadith, Arabic +
-  English, NOT yet reviewed religiously by user), settings screen (display
+  English; sources verified Dec 20, 2026), settings screen (display
   mode, content style, session duration), reading card + preview on dashboard.
 - M3 done: Android side complete but NOT yet compiled (no Java/SDK on dev
   machine): BlockerService (accessibility, session state machine, Handler),
@@ -172,8 +175,7 @@ is on content, not design.
   settings change); overlay keeps its position across sessions and counts
   each *distinct* text shown (`visited` set) — confirm reports
   (readingSeconds, itemCount) and stats record all viewed items.
-- TODO (user/device): review religious texts before release, manual test
-  protocol below.
+- TODO (user/device): manual test protocol below.
 - M8 done (Sep 5, 2026): iOS implementation written entirely on Linux — Dart
   platform abstraction, Runner bridge (auth/picker/stats/sync), SwiftUI
   FamilyActivityPicker, 3 Screen Time extensions, XcodeGen project spec,

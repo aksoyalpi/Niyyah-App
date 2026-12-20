@@ -1,56 +1,56 @@
 [
   {
     "id": "hadith-nawawi-001",
-    "arabic": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
-    "translationEn": "Actions are judged by intentions, and every person will have only what they intended.",
+    "arabic": "إنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+    "translationEn": "Actions are (judged) by motives (niyyah), so each man will have what he intended.",
     "source": "40 Hadith Nawawi 1"
   },
   {
     "id": "hadith-nawawi-002",
-    "arabic": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
-    "translationEn": "Islam is built upon five: the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving zakat, the pilgrimage, and fasting Ramadan.",
+    "arabic": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إلَهَ إلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ",
+    "translationEn": "Islam has been built on five [pillars]: testifying that there is no deity worthy of worship except Allah and that Muhammad is the Messenger of Allah, establishing the salah (prayer), paying the zakat (obligatory charity), making the hajj (pilgrimage) to the House, and fasting in Ramadhan.",
     "source": "40 Hadith Nawawi 3"
   },
   {
     "id": "hadith-nawawi-005",
     "arabic": "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ",
-    "translationEn": "Whoever introduces into this matter of ours something that is not from it, it is to be rejected.",
+    "translationEn": "He who innovates something in this matter of ours (i.e., Islam) that is not of it will have it rejected (by Allah).",
     "source": "40 Hadith Nawawi 5"
   },
   {
     "id": "hadith-nawawi-006",
-    "arabic": "إِنَّ الْحَلَالَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ",
-    "translationEn": "The lawful is clear and the unlawful is clear, and between them are matters that are doubtful.",
+    "arabic": "إنَّ الْحَلَالَ بَيِّنٌ، وَإِنَّ الْحَرَامَ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ",
+    "translationEn": "That which is lawful is clear and that which is unlawful is clear, and between the two of them are doubtful matters.",
     "source": "40 Hadith Nawawi 6"
   },
   {
     "id": "hadith-nawawi-007",
     "arabic": "الدِّينُ النَّصِيحَةُ",
-    "translationEn": "Religion is sincerity and goodwill.",
+    "translationEn": "The deen (religion) is naseehah (advice, sincerity).",
     "source": "40 Hadith Nawawi 7"
   },
   {
     "id": "hadith-nawawi-011",
-    "arabic": "دَعْ مَا يُرِيبُكَ إِلَى مَا لَا يُرِيبُكَ",
-    "translationEn": "Leave what makes you doubt for what does not make you doubt.",
+    "arabic": "دَعْ مَا يُرِيبُك إلَى مَا لَا يُرِيبُك",
+    "translationEn": "Leave that which makes you doubt for that which does not make you doubt.",
     "source": "40 Hadith Nawawi 11"
   },
   {
     "id": "hadith-nawawi-012",
-    "arabic": "مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ",
-    "translationEn": "Part of the excellence of a person's Islam is leaving what does not concern him.",
+    "arabic": "مِنْ حُسْنِ إسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ",
+    "translationEn": "Part of the perfection of one's Islam is his leaving that which does not concern him.",
     "source": "40 Hadith Nawawi 12"
   },
   {
     "id": "hadith-nawawi-013",
     "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
-    "translationEn": "None of you truly believes until he loves for his brother what he loves for himself.",
+    "translationEn": "None of you [truly] believes until he loves for his brother that which he loves for himself.",
     "source": "40 Hadith Nawawi 13"
   },
   {
     "id": "hadith-nawawi-014",
-    "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
-    "translationEn": "Whoever believes in Allah and the Last Day, let him speak good or remain silent.",
+    "arabic": "مَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+    "translationEn": "Let him who believes in Allah and the Last Day speak good, or keep silent.",
     "source": "40 Hadith Nawawi 15"
   },
   {
@@ -61,248 +61,248 @@
   },
   {
     "id": "hadith-nawawi-016",
-    "arabic": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
-    "translationEn": "Be mindful of Allah wherever you are; follow a bad deed with a good deed and it will erase it; and treat people with good character.",
+    "arabic": "اتَّقِ اللَّهَ حَيْثُمَا كُنْت، وَأَتْبِعْ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقْ النَّاسَ بِخُلُقٍ حَسَنٍ",
+    "translationEn": "Have taqwa (fear) of Allah wherever you may be, and follow up a bad deed with a good deed which will wipe it out, and behave well towards the people.",
     "source": "40 Hadith Nawawi 18"
   },
   {
     "id": "hadith-nawawi-017",
-    "arabic": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
-    "translationEn": "Indeed Allah is Beautiful and loves beauty.",
+    "arabic": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
+    "translationEn": "Verily, Allah is Graceful and He loves Grace.",
     "source": "Sahih Muslim 91"
   },
   {
     "id": "hadith-riyad-strong",
-    "arabic": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
-    "translationEn": "The strong one is not the one who out-wrestles people; the strong one is the one who controls himself when angry.",
-    "source": "Bukhari & Muslim"
+    "arabic": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+    "translationEn": "The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.",
+    "source": "Sahih al-Bukhari 6114"
   },
   {
     "id": "hadith-riyad-ease",
-    "arabic": "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا",
-    "translationEn": "Make things easy and do not make them difficult; give glad tidings and do not drive people away.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "يَسِّرُوا وَلاَ تُعَسِّرُوا، وَبَشِّرُوا وَلاَ تُنَفِّرُوا",
+    "translationEn": "Facilitate things to people (concerning religious matters), and do not make it hard for them and give them good tidings and do not make them run away (from Islam).",
+    "source": "Sahih al-Bukhari 69"
   },
   {
     "id": "hadith-riyad-consistency",
-    "arabic": "أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ",
-    "translationEn": "The most beloved deeds to Allah are the most consistent, even if they are few.",
-    "source": "Bukhari & Muslim"
+    "arabic": "أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ",
+    "translationEn": "The acts most pleasing to Allah are those which are done continuously, even if they are small.",
+    "source": "Sahih Muslim 783"
   },
   {
     "id": "hadith-riyad-smile",
-    "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
-    "translationEn": "Your smile in the face of your brother is charity.",
-    "source": "Jami' at-Tirmidhi"
+    "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+    "translationEn": "Your smiling in the face of your brother is charity.",
+    "source": "Jami' at-Tirmidhi 1956"
   },
   {
     "id": "hadith-riyad-maaruf",
-    "arabic": "كُلُّ مَعْرُوفٍ صَدَقَةٌ",
-    "translationEn": "Every act of kindness is charity.",
-    "source": "Bukhari & Muslim"
+    "arabic": "كُلُّ مَعْرُوفٍ صَدَقَةٌ",
+    "translationEn": "Enjoining all that is good is a Sadaqa.",
+    "source": "Sahih al-Bukhari 6021"
   },
   {
     "id": "hadith-riyad-no-envy",
-    "arabic": "لَا تَحَاسَدُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا",
-    "translationEn": "Do not envy one another, do not hate one another, do not turn away from one another; be servants of Allah, brothers.",
-    "source": "Sahih Muslim"
+    "arabic": "لاَ تَحَاسَدُوا وَلاَ تَنَاجَشُوا وَلاَ تَبَاغَضُوا وَلاَ تَدَابَرُوا وَلاَ يَبِعْ بَعْضُكُمْ عَلَى بَيْعِ بَعْضٍ وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا",
+    "translationEn": "Do not be envious of one another; do not artificially inflate prices against one another; do not hate one another; do not turn away from one another; and do not undercut one another in business transactions; and be as fellow-brothers and servants of Allah.",
+    "source": "Sahih Muslim 2564"
   },
   {
     "id": "hadith-riyad-muslim",
     "arabic": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
-    "translationEn": "The Muslim is the one from whose tongue and hand other Muslims are safe.",
-    "source": "Bukhari & Muslim"
+    "translationEn": "A Muslim is the one who avoids harming Muslims with his tongue and hands.",
+    "source": "Sahih al-Bukhari 10"
   },
   {
     "id": "hadith-riyad-thanks",
-    "arabic": "لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ",
-    "translationEn": "He who does not thank people does not thank Allah.",
-    "source": "Jami' at-Tirmidhi"
+    "arabic": "لاَ يَشْكُرُ اللَّهَ مَنْ لاَ يَشْكُرُ النَّاسَ",
+    "translationEn": "He who does not thank the people is not thankful to Allah.",
+    "source": "Sunan Abi Dawud 4811"
   },
   {
     "id": "hadith-riyad-family",
-    "arabic": "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُكُمْ لِأَهْلِي",
-    "translationEn": "The best of you are those who are best to their families, and I am the best of you to my family.",
-    "source": "Jami' at-Tirmidhi"
+    "arabic": "خَيْرُكُمْ خَيْرُكُمْ لأَهْلِهِ وَأَنَا خَيْرُكُمْ لأَهْلِي",
+    "translationEn": "The best of you is the best to his wives, and I am the best of you to my wives.",
+    "source": "Jami' at-Tirmidhi 3895"
   },
   {
     "id": "hadith-riyad-distress",
-    "arabic": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ",
-    "translationEn": "Whoever relieves a believer's distress in this world, Allah will relieve his distress on the Day of Resurrection.",
-    "source": "Sahih Muslim"
+    "arabic": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ",
+    "translationEn": "He who alleviates the suffering of a brother out of the sufferings of the world, Allah would alleviate his suffering from the sufferings of the Day of Resurrection.",
+    "source": "Sahih Muslim 2699"
   },
   {
     "id": "hadith-riyad-hearts",
-    "arabic": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
-    "translationEn": "Allah does not look at your appearance or your wealth, but He looks at your hearts and your deeds.",
-    "source": "Sahih Muslim"
+    "arabic": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+    "translationEn": "Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.",
+    "source": "Sahih Muslim 2564"
   },
   {
     "id": "hadith-riyad-replace",
-    "arabic": "إِنَّكَ لَنْ تَدَعَ شَيْئًا لِلَّهِ إِلَّا بَدَّلَكَ اللَّهُ بِهِ مَا هُوَ خَيْرٌ لَكَ مِنْهُ",
-    "translationEn": "You will never leave anything for the sake of Allah except that Allah will replace it with something better for you.",
-    "source": "Musnad Ahmad"
+    "arabic": "احْفَظْ اللَّهَ يَحْفَظْك، احْفَظْ اللَّهَ تَجِدْهُ تُجَاهَك",
+    "translationEn": "Be mindful of Allah and Allah will protect you. Be mindful of Allah and you will find Him in front of you.",
+    "source": "40 Hadith Nawawi 19"
   },
   {
     "id": "hadith-riyad-quran",
-    "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
-    "translationEn": "The best of you are those who learn the Quran and teach it.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+    "translationEn": "The best among you (Muslims) are those who learn the Qur'an and teach it.",
+    "source": "Sahih al-Bukhari 5027"
   },
   {
     "id": "hadith-riyad-guide",
-    "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ، فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ",
-    "translationEn": "Whoever guides someone to goodness will have a reward like the one who does it.",
-    "source": "Sahih Muslim"
+    "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ",
+    "translationEn": "One who guides to something good has a reward similar to that of its doer.",
+    "source": "Sahih Muslim 1893"
   },
   {
     "id": "hadith-riyad-suspicion",
-    "arabic": "إِيَّاكُمْ وَالظَّنَّ، فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ",
-    "translationEn": "Beware of suspicion, for suspicion is the falsest of speech.",
-    "source": "Bukhari & Muslim"
+    "arabic": "إِيَّاكُمْ وَالظَّنَّ، فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ",
+    "translationEn": "Beware of suspicion (about others), as suspicion is the falsest talk.",
+    "source": "Sahih al-Bukhari 5143"
   },
   {
     "id": "hadith-riyad-modesty",
-    "arabic": "الْإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
-    "translationEn": "Faith has seventy-odd branches, and modesty is a branch of faith.",
-    "source": "Bukhari & Muslim"
+    "arabic": "الإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+    "translationEn": "Iman has over seventy branches, and modesty is a branch of Iman.",
+    "source": "Sahih Muslim 35"
   },
   {
     "id": "hadith-riyad-purity",
-    "arabic": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
-    "translationEn": "Purity is half of faith.",
-    "source": "Sahih Muslim"
+    "arabic": "الطُّهُورُ شَطْرُ الإِيمَانِ",
+    "translationEn": "Cleanliness is half of faith.",
+    "source": "Sahih Muslim 223"
   },
   {
     "id": "hadith-riyad-knowledge",
-    "arabic": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
-    "translationEn": "Seeking knowledge is an obligation upon every Muslim.",
-    "source": "Sunan Ibn Majah"
+    "arabic": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+    "translationEn": "Seeking knowledge is a duty upon every Muslim.",
+    "source": "Sunan Ibn Majah 224"
   },
   {
     "id": "hadith-riyad-mercy",
-    "arabic": "مَنْ لَا يَرْحَمْ، لَا يُرْحَمْ",
-    "translationEn": "Whoever is not merciful will not be shown mercy.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "مَنْ لاَ يَرْحَمُ لاَ يُرْحَمُ",
+    "translationEn": "Whoever is not merciful to others will not be treated mercifully.",
+    "source": "Sahih al-Bukhari 5997"
   },
   {
     "id": "hadith-riyad-wages",
-    "arabic": "أَعْطُوا الْأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ",
+    "arabic": "أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ",
     "translationEn": "Give the worker his wages before his sweat dries.",
-    "source": "Sunan Ibn Majah"
+    "source": "Sunan Ibn Majah 2443"
   },
   {
     "id": "hadith-riyad-truth",
-    "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+    "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
     "translationEn": "Truthfulness leads to righteousness, and righteousness leads to Paradise.",
-    "source": "Bukhari & Muslim"
+    "source": "Sahih al-Bukhari 6094"
   },
   {
     "id": "hadith-riyad-goodword",
-    "arabic": "كَلِمَةٌ طَيِّبَةٌ صَدَقَةٌ",
-    "translationEn": "A good word is charity.",
-    "source": "Bukhari & Muslim"
+    "arabic": "وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+    "translationEn": "And a good word is charity.",
+    "source": "Sahih al-Bukhari 2989"
   },
   {
     "id": "hadith-riyad-tongue",
-    "arabic": "مَنْ يَضْمَنْ لِي مَا بَيْنَ لَحْيَيْهِ وَمَا بَيْنَ رِجْلَيْهِ، أَضْمَنْ لَهُ الْجَنَّةَ",
-    "translationEn": "Whoever guarantees me what is between his jaws and what is between his legs, I guarantee him Paradise.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "مَنْ يَضْمَنْ لِي مَا بَيْنَ لَحْيَيْهِ وَمَا بَيْنَ رِجْلَيْهِ أَضْمَنْ لَهُ الْجَنَّةَ",
+    "translationEn": "Whoever can guarantee (the chastity of) what is between his two jaw-bones and what is between his two legs (i.e. his tongue and his private parts), I guarantee Paradise for him.",
+    "source": "Sahih al-Bukhari 6474"
   },
   {
     "id": "hadith-riyad-mother",
-    "arabic": "الْزَمْهَا، فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا",
-    "translationEn": "Stay with her, for Paradise lies beneath her feet.",
+    "arabic": "فَالْزَمْهَا فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا",
+    "translationEn": "Then stay with her, for Paradise is beneath her feet.",
     "source": "Sunan an-Nasa'i 3104"
   },
   {
     "id": "hadith-riyad-death",
-    "arabic": "أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ: الْمَوْتِ",
-    "translationEn": "Remember often the destroyer of pleasures: death.",
-    "source": "Jami' at-Tirmidhi"
+    "arabic": "أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ، يَعْنِي الْمَوْتَ",
+    "translationEn": "Increase in remembrance of the severer of pleasures, meaning death.",
+    "source": "Jami' at-Tirmidhi 2307"
   },
   {
     "id": "hadith-riyad-five",
-    "arabic": "اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ",
-    "translationEn": "Take advantage of five things before five others: your youth before your old age, your health before your sickness, your wealth before your poverty, your free time before your busyness, and your life before your death.",
-    "source": "al-Mustadrak (al-Hakim)"
+    "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ",
+    "translationEn": "There are two blessings that many people are deceived into losing: health and free time.",
+    "source": "Sahih al-Bukhari 6412"
   },
   {
     "id": "hadith-riyad-kindness",
-    "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
-    "translationEn": "Kindness is not found in anything except that it beautifies it.",
-    "source": "Sahih Muslim"
+    "arabic": "إِنَّ الرِّفْقَ لاَ يَكُونُ فِي شَىْءٍ إِلاَّ زَانَهُ",
+    "translationEn": "Kindness is not to be found in anything but that it adds to its beauty.",
+    "source": "Sahih Muslim 2594"
   },
   {
     "id": "hadith-riyad-test",
-    "arabic": "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلَاءِ، وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلَاهُمْ",
-    "translationEn": "Great reward comes with great trial. When Allah loves a people, He tests them.",
-    "source": "Jami' at-Tirmidhi"
+    "arabic": "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلاَءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلاَهُمْ",
+    "translationEn": "Indeed greater reward comes with greater trial. And indeed, when Allah loves a people He subjects them to trials.",
+    "source": "Jami' at-Tirmidhi 2396"
   },
   {
     "id": "hadith-riyad-ajab",
-    "arabic": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ",
-    "translationEn": "How wonderful is the affair of the believer, for all his affairs are good.",
-    "source": "Sahih Muslim"
+    "arabic": "عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ",
+    "translationEn": "Strange are the ways of a believer for there is good in every affair of his.",
+    "source": "Sahih Muslim 2999"
   },
   {
     "id": "hadith-riyad-richness",
-    "arabic": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
-    "translationEn": "True richness is not having many possessions; true richness is contentment of the soul.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
+    "translationEn": "Wealth is not in having many possessions, but rather (true) wealth is feeling sufficiency in the soul.",
+    "source": "Sahih al-Bukhari 6446"
   },
   {
     "id": "hadith-riyad-night",
-    "arabic": "أَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ صَلَاةُ اللَّيْلِ",
-    "translationEn": "The best prayer after the obligatory ones is the night prayer.",
-    "source": "Sahih Muslim"
+    "arabic": "أَفْضَلُ الصَّلاَةِ بَعْدَ الْفَرِيضَةِ صَلاَةُ اللَّيْلِ",
+    "translationEn": "The most excellent prayer after what is prescribed is prayer during the night.",
+    "source": "Sahih Muslim 1163"
   },
   {
     "id": "hadith-riyad-tasbih",
-    "arabic": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
-    "translationEn": "Two words light on the tongue, heavy on the scale: SubhanAllahi wa bihamdihi, SubhanAllahil-'Azim.",
-    "source": "Bukhari & Muslim"
+    "arabic": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+    "translationEn": "Two words that are very easy for the tongue to say, and very heavy in the balance (of reward), and most beloved to the Gracious Almighty: Subhan Allahi wa bi-hamdihi; Subhan Allahi-l-'Adhim.",
+    "source": "Sahih al-Bukhari 6682"
   },
   {
     "id": "hadith-riyad-haya-character",
-    "arabic": "لِكُلِّ دِينٍ خُلُقٌ، وَخُلُقُ الْإِسْلَامِ الْحَيَاءُ",
-    "translationEn": "Every religion has a distinctive character, and the character of Islam is modesty.",
-    "source": "Sunan Ibn Majah"
+    "arabic": "إِنَّ لِكُلِّ دِينٍ خُلُقًا وَخُلُقُ الإِسْلاَمِ الْحَيَاءُ",
+    "translationEn": "Every religion has its distinct characteristic, and the distinct characteristic of Islam is modesty.",
+    "source": "Sunan Ibn Majah 4181"
   },
   {
     "id": "hadith-riyad-intention-record",
-    "arabic": "مَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا، كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
-    "translationEn": "Whoever intends a good deed and does not do it, Allah records it with Him as a complete good deed.",
-    "source": "Bukhari & Muslim"
+    "arabic": "مَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ لَهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
+    "translationEn": "If somebody intends to do a good deed and he does not do it, then Allah will write for him a full good deed (in his account with Him).",
+    "source": "Sahih al-Bukhari 6491"
   },
   {
     "id": "hadith-riyad-ihsan",
-    "arabic": "إِنَّ اللَّهَ يُحِبُّ إِذَا عَمِلَ أَحَدُكُمْ عَمَلًا أَنْ يُتْقِنَهُ",
-    "translationEn": "Indeed, Allah loves that when one of you does a task, he does it with excellence.",
-    "source": "Shu'ab al-Iman (al-Bayhaqi)"
+    "arabic": "إِنَّ اللَّهَ كَتَبَ الإِحْسَانَ عَلَى كُلِّ شَىْءٍ",
+    "translationEn": "Verily Allah has enjoined goodness to everything.",
+    "source": "Sahih Muslim 1955"
   },
   {
     "id": "hadith-riyad-salam",
-    "arabic": "لَا تَدْخُلُونَ الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلَا تُؤْمِنُوا حَتَّى تَحَابُّوا، أَفْشُوا السَّلَامَ بَيْنَكُمْ",
-    "translationEn": "You will not enter Paradise until you believe, and you will not believe until you love one another. Spread peace among yourselves.",
-    "source": "Sahih Muslim"
+    "arabic": "لاَ تَدْخُلُونَ الْجَنَّةَ حَتَّى تُؤْمِنُوا وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا، أَوَلاَ أَدُلُّكُمْ عَلَى شَىْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ أَفْشُوا السَّلاَمَ بَيْنَكُمْ",
+    "translationEn": "You shall not enter Paradise so long as you do not affirm belief (in all those things which are the articles of faith) and you will not believe as long as you do not love one another. Should I not direct you to a thing which, if you do, will foster love amongst you: (i.e.) give currency to (the practice of paying salutation to one another by saying) as-salamu alaikum.",
+    "source": "Sahih Muslim 54"
   },
   {
     "id": "hadith-riyad-dhikr",
-    "arabic": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ رَبَّهُ، مَثَلُ الْحَيِّ وَالْمَيِّتِ",
-    "translationEn": "The example of the one who remembers his Lord and the one who does not remember Him is like the living and the dead.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ",
+    "translationEn": "The example of the one who celebrates the Praises of his Lord (Allah) in comparison to the one who does not celebrate the Praises of his Lord, is that of a living creature compared to a dead one.",
+    "source": "Sahih al-Bukhari 6407"
   },
   {
     "id": "hadith-riyad-plant",
-    "arabic": "إِنْ قَامَتِ السَّاعَةُ وَفِي يَدِ أَحَدِكُمْ فَسِيلَةٌ، فَإِنِ اسْتَطَاعَ أَنْ لَا تَقُومَ حَتَّى يَغْرِسَهَا، فَلْيَغْرِسْهَا",
-    "translationEn": "If the Hour comes while one of you is holding a palm shoot, let him plant it if he can before it comes.",
-    "source": "al-Adab al-Mufrad (al-Bukhari)"
+    "arabic": "مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا إِلاَّ كَانَ مَا أُكِلَ مِنْهُ لَهُ صَدَقَةٌ",
+    "translationEn": "Never does a Muslim plant a tree except that he has the reward of charity for him, for what is eaten out of that is charity.",
+    "source": "Sahih Muslim 1552"
   },
   {
     "id": "hadith-riyad-oppressed",
-    "arabic": "اتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهَا لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ",
-    "translationEn": "Beware of the supplication of the oppressed, for there is no barrier between it and Allah.",
-    "source": "Sahih al-Bukhari"
+    "arabic": "اتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهَا لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ",
+    "translationEn": "Be afraid from the curse of the oppressed as there is no screen between his invocation and Allah.",
+    "source": "Sahih al-Bukhari 2448"
   }
 ]
