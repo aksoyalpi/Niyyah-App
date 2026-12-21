@@ -51,14 +51,14 @@ PERMISSIONS AND WHY THEY ARE NEEDED
 WHAT NIYYAH IS NOT
 Niyyah does not collect your data, does not lock your phone, and does not require a connection. It is a small, focused tool: read a verse, confirm, and carry on.
 
-Read our privacy policy: https://niyyah.pages.dev/privacy-app.html
+Read our privacy policy: https://niyyah-app.alaksoftware.workers.dev/privacy-app
 ```
 
 **App category:** Productivity (alternative: Lifestyle)
 **Tags (max 5, from Google Play's fixed list):** Religious text, Self-help, Productivity, Lifestyle, Privacy & security
 **Contact email:** kontakt@alperenaksoy.de
-**Website:** https://niyyah.pages.dev
-**Privacy policy URL:** https://niyyah.pages.dev/privacy-app.html (requires deploying the updated website)
+**Website:** https://niyyah-app.alaksoftware.workers.dev/
+**Privacy policy URL:** https://niyyah-app.alaksoftware.workers.dev/privacy-app
 
 ## Graphics (ready in this folder)
 

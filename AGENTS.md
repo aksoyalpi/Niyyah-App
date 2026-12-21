@@ -272,10 +272,11 @@ is on content, not design.
   disclosure dialog added before opening system settings (Play policy).
   Store assets in `store/play/` (listing.md with copy + Play declarations,
   512 icon, 1024x500 feature graphic, 4× 1080x1920 9:16 screenshots).
-  Website: `website/privacy-app.html` (app privacy policy, linked from
-  index/privacy/imprint footers; brand icons on legal pages updated to Noon;
-  needs deploy to niyyah.pages.dev). Keystore backup + Play Console account
-  + first AAB upload pending user. No INTERNET permission in release build.
+  Website deployed at https://niyyah-app.alaksoftware.workers.dev/
+  (app privacy policy at /privacy-app). Version bumped to 1.0.0+2 (versionCode
+  2) for the second AAB upload after versionCode 1 was already used. Keystore
+  backup + Play Console account pending user. No INTERNET permission in release
+  build.
 
 
 ## Verification
