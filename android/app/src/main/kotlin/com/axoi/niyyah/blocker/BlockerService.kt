@@ -61,7 +61,7 @@ class BlockerService : AccessibilityService() {
     override fun onInterrupt() = Unit
 
     override fun onDestroy() {
-        overlay.dismiss()
+        if (::overlay.isInitialized) overlay.dismiss()
         handler.removeCallbacksAndMessages(null)
         super.onDestroy()
     }
